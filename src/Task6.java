@@ -1,4 +1,5 @@
-import java.util.*;
+import java.util.Locale;
+import java.util.Scanner;
 
 class Circle {
     double radius;

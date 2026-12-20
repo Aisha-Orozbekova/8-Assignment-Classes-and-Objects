@@ -1,4 +1,4 @@
-import java.util.*;
+import java.util.Scanner;
 
 class Fraction {
     int numerator, denominator;
